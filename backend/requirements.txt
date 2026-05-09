@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+python-multipart
+sqlalchemy
+aiosqlite
+python-dotenv
+httpx
+pydantic-settings
+paddleocr
+PyMuPDF
+chromadb
+sentence-transformers
+pandas
+networkx
+ultralytics
+opencv-python-headless
+numpy

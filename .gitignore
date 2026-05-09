@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+
+# Data & Cache
+backend/data/
+frontend/.next/
+.DS_Store
+
+# Secrets
+.env
+GITHUB_TOKEN.txt
+FEATHERLESS_API_KEY.txt
