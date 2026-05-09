@@ -1,0 +1,24 @@
+{
+  "status": "success",
+  "version": "v1.0",
+  "duration_ms": 7,
+  "entities": [
+    {
+      "entity_type": "location",
+      "value": "Extracted Location (Mocked)",
+      "confidence": 0.8,
+      "source_model": "meta-llama/Meta-Llama-3-8B-Instruct",
+      "source_page": 1,
+      "source_evidence_id": "2b24c830-72af-4ed8-a525-8a234446c1b2"
+    },
+    {
+      "entity_type": "timestamp",
+      "value": "2023-10-25 14:30:00",
+      "confidence": 0.9,
+      "source_model": "meta-llama/Meta-Llama-3-8B-Instruct",
+      "source_page": 1,
+      "source_evidence_id": "2b24c830-72af-4ed8-a525-8a234446c1b2"
+    }
+  ],
+  "cache_key": "65c273fac41ff69edb69c489ef03cbd4"
+}
